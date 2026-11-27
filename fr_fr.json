@@ -1,0 +1,10 @@
+{
+  "item.copywand.copy_wand": "Baguette de copie",
+  "key.category.copywand.main": "Copy Wand",
+  "key.copywand.forward": "Décaler : avant (Shift +)",
+  "key.copywand.back": "Décaler : arrière (Shift +)",
+  "key.copywand.left": "Décaler : gauche (Shift +)",
+  "key.copywand.right": "Décaler : droite (Shift +)",
+  "key.copywand.up": "Décaler : haut (Shift +)",
+  "key.copywand.down": "Décaler : bas (Shift +)"
+}

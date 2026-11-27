@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["  E", " S ", "S  "],
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "S": "minecraft:stick"
+  },
+  "result": { "id": "copywand:copy_wand", "count": 1 }
+}

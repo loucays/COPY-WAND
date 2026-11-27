@@ -1,0 +1,10 @@
+{
+  "item.copywand.copy_wand": "Copy Wand",
+  "key.category.copywand.main": "Copy Wand",
+  "key.copywand.forward": "Move paste: forward (Shift +)",
+  "key.copywand.back": "Move paste: back (Shift +)",
+  "key.copywand.left": "Move paste: left (Shift +)",
+  "key.copywand.right": "Move paste: right (Shift +)",
+  "key.copywand.up": "Move paste: up (Shift +)",
+  "key.copywand.down": "Move paste: down (Shift +)"
+}
